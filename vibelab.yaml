@@ -1,0 +1,30 @@
+app:
+  id: "7720754115491577906"
+  name: "小柴到家"
+  slogan: "把球扔到茶几边，等小柴叼回你手里。"
+  description: |-
+    【PICO Space Program 参赛作品】小柴到家是一款混合现实宠物陪伴应用。戴上头显，一只黑柴就住进了你的房间。它会在家具旁停下来闻一闻，在你起身时跟上来，也会在走累后找地方趴下。
+
+    试着把球扔到茶几旁。小柴会寻找能走过去、也能把球送回来的路。遇到转不开身的窄道，它还会尝试叼着球倒退回来。你可以从它嘴边接球，接着玩下一轮。
+
+    第一次体验建议选择迷你体型，允许空间识别，慢慢看向脚前的空地和家具边缘。先点「一键扔球」，再开启手势，试试捏合拿球、挥手投掷和摸头。房间很小时，也可以试试口袋体型。
+
+    在已识别的地面或低矮台面上方轻拍两次，小柴会尝试走过去卧下或跳上台面。无需触碰家具，请注意周围环境。手部遮挡、扫描不完整或落脚空间不足都可能影响互动。
+  tags: [ vibelab_server_vibe_app_tag_social_lifestyle ]
+  category: application
+  icon: "app/src/main/res/mipmap-xxxhdpi/ic_spatial_launcher.png"
+  landscape: "docs/cover.png"
+  detail_images: [ "docs/fetch.png" ]
+  videos: []
+version:
+  name: "1.0.0"
+  notes: "首个参赛版本。提供四档体型、真实房间探索、跟随与避障、摸头、手势投球与一键扔球、双拍召唤和家具互动。"
+  review_notes: "请使用支持空间扫描与手部追踪的 PICO 头显，允许空间识别。先选迷你 40%，扫描连续地面后尝试一键扔球。捏合拿球和拍击需另开手部追踪。台面需有起跳、落脚与返回空间。图片是使用应用模型制作的示意图。"
+build:
+  repo_url: "https://github.com/SunnyDayDayUp/shiba-at-home"
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: "Codex CLI"
+  ai_model: "GPT-6"
+  features: [ hand_tracking, mixed_reality ]
+  teammates: []

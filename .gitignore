@@ -39,9 +39,7 @@ google-services.json
 *.hprof
 
 # Local release workspace
-vibelab.yaml
 .vibelab*/
 .env*
 *.pem
 *.p12
-.vibelab/
